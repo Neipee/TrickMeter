@@ -125,11 +125,15 @@ public final class MainActivity extends Activity implements SensorEventListener 
             }
             return insets;
         });
-        FrameLayout frame = new FrameLayout(this);
+        FrameLayout frame = new FrameLayout(this) {
+            @Override protected void onMeasure(int widthSpec, int heightSpec) {
+                getChildAt(0).getLayoutParams().width = Math.min(MeasureSpec.getSize(widthSpec), dp(520));
+                super.onMeasure(widthSpec, heightSpec);
+            }
+        };
         scroll.addView(frame);
         LinearLayout page = column();
-        int contentWidth = Math.min(getResources().getDisplayMetrics().widthPixels, dp(520));
-        frame.addView(page, new FrameLayout.LayoutParams(contentWidth, -2, Gravity.TOP | Gravity.CENTER_HORIZONTAL));
+        frame.addView(page, new FrameLayout.LayoutParams(-1, -2, Gravity.TOP | Gravity.CENTER_HORIZONTAL));
         page.setPadding(dp(20), dp(18), dp(20), dp(22));
 
         TextView title = label("TrickMeter", 40, INK, true);

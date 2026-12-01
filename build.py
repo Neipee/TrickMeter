@@ -15,7 +15,7 @@ MAIN = ROOT / "app" / "src" / "main"
 TEST = ROOT / "app" / "src" / "test" / "java"
 IS_WINDOWS = os.name == "nt"
 BUILD_TOOLS = "36.0.0"
-APK_NAME = "TrickMeter-v1.0.0.apk"
+APK_NAME = "TrickMeter-v1.0.1.apk"
 
 
 def run(*args, env=None):

@@ -2,7 +2,7 @@
 
 TrickMeter mesure les rotations d’un téléphone Android. L’application affiche l’axe dominant, les tours signés, le nombre de tours complets estimés et un multiplicateur égal à ce nombre. Le traitement se fait sur l’appareil, sans compte ni autorisation réseau.
 
-[Télécharger l’APK signé v1.0.0](https://github.com/Neipee/TrickMeter/releases/download/v1.0.0/TrickMeter-v1.0.0.apk) · Android 6.0 (API 23) ou ultérieur.
+[Télécharger l’APK signé v1.0.1](https://github.com/Neipee/TrickMeter/releases/download/v1.0.1/TrickMeter-v1.0.1.apk) · Android 6.0 (API 23) ou ultérieur.
 
 ## Utilisation
 
@@ -23,6 +23,6 @@ python build.py --tests-only
 python build.py
 ```
 
-Le second appel exécute les tests et écrit l’APK dans `dist/`. Vous pouvez l’installer avec `adb install -r dist/TrickMeter-v1.0.0.apk`. Par défaut, le script signe l’APK avec une clé de développement propre à la machine. Pour signer avec votre propre magasin PKCS#12, renseignez le mot de passe dans la variable d’environnement `TRICKMETER_KEY_PASSWORD`, puis exécutez `python build.py --keystore chemin/vers/cle.p12`. L’alias par défaut est `trickmeter`. Il peut être changé avec `--alias`. Les mises à jour d’une installation doivent conserver la même clé de signature.
+Le second appel exécute les tests et écrit l’APK dans `dist/`. Vous pouvez l’installer avec `adb install -r dist/TrickMeter-v1.0.1.apk`. Par défaut, le script signe l’APK avec une clé de développement propre à la machine. Pour signer avec votre propre magasin PKCS#12, renseignez le mot de passe dans la variable d’environnement `TRICKMETER_KEY_PASSWORD`, puis exécutez `python build.py --keystore chemin/vers/cle.p12`. L’alias par défaut est `trickmeter`. Il peut être changé avec `--alias`. Les mises à jour d’une installation doivent conserver la même clé de signature.
 
 Les traces couvrent un et deux tours, les trois axes, les deux signes, le bruit, l’immobilité, la rotation partielle, les axes mixtes, l’inversion de sens, les mesures manquantes ou saturées, la calibration et les bornes temporelles des modes Tenu et Lancer.
